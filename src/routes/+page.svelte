@@ -29,6 +29,8 @@
 				class="headshot rounded-3xl"
 				width="250"
 				height="250"
+				sizes="250px"
+				fetchpriority="high"
 			/>
 			<h1 class="my-2 text-5xl">Matt Provost</h1>
 			<p class="text-center">
