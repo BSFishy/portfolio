@@ -2,7 +2,7 @@
 title: Absolute Cinema
 tagline: Scorsese himself would be proud
 date: 2025-07-30T19:00:00.000-06:00
-draft: false
+draft: true
 ---
 
 In a recent stream, [DougDoug](https://www.twitch.tv/dougdoug) taught
