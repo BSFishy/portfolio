@@ -1,12 +1,12 @@
 <script>
-	import Centered from '$lib/Centered.svelte';
-	import Github from '$lib/icons/Github.svelte';
-	import LinkedIn from '$lib/icons/LinkedIn.svelte';
-	import Blog from '$lib/icons/Blog.svelte';
-	import AWS from '$lib/icons/AWS.svelte';
-	import Cloudflare from '$lib/icons/Cloudflare.svelte';
-	import Office from '$lib/icons/Office.svelte';
-	import Experience from '$lib/Experience.svelte';
+	import Centered from '#lib/Centered.svelte';
+	import Github from '#lib/icons/Github.svelte';
+	import LinkedIn from '#lib/icons/LinkedIn.svelte';
+	import Blog from '#lib/icons/Blog.svelte';
+	import AWS from '#lib/icons/AWS.svelte';
+	import Cloudflare from '#lib/icons/Cloudflare.svelte';
+	import Office from '#lib/icons/Office.svelte';
+	import Experience from '#lib/Experience.svelte';
 </script>
 
 <svelte:head>

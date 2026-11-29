@@ -1,6 +1,6 @@
 <script lang="ts">
 	import type { PageData } from './$types';
-	import Centered from '$lib/Centered.svelte';
+	import Centered from '#lib/Centered.svelte';
 
 	export let data: PageData;
 

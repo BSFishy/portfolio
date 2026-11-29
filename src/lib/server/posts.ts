@@ -1,4 +1,4 @@
-import { dev } from '$app/environment';
+import { dev } from '$app/env';
 import { unified } from 'unified';
 import rehypeShiki from '@shikijs/rehype';
 import remarkParse from 'remark-parse';
