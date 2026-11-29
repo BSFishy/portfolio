@@ -5,3 +5,12 @@ main = ".svelte-kit/cloudflare/_worker.js"
 [assets]
 directory = ".svelte-kit/cloudflare"
 binding = "ASSETS"
+
+[observability.logs]
+enabled = true
+
+[observability.traces]
+enabled = true
+
+[observability.issues]
+enabled = true
